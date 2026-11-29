@@ -5,13 +5,13 @@
 ## 直接引用
 
 ```
-https://cdn.jsdelivr.net/gh/xfhgzxf/iptv@main/live.m3u
+https://cdn.jsdelivr.net/gh/xfhgzxf/79884@main/live.m3u
 ```
 
 备用（可能被墙）：
 
 ```
-https://raw.githubusercontent.com/xfhgzxf/iptv/main/live.m3u
+https://raw.githubusercontent.com/xfhgzxf/79884/main/live.m3u
 ```
 
 ## 说明
