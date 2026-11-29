@@ -1,9 +1,9 @@
 #EXTM3U x-tvg-url="https://cdn.jsdelivr.net/gh/xfhgzxf/79884@main/epg.xml" url-tvg="https://cdn.jsdelivr.net/gh/xfhgzxf/79884@main/epg.xml" tvg-url="https://cdn.jsdelivr.net/gh/xfhgzxf/79884@main/epg.xml"
-#EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1(1080p)
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
 http://173.208.212.130:8181/1080p/cctv1.m3u8
-#EXTINF:-1 tvg-name="CCTV2" group-title="央视频道",CCTV2(1080p)
+#EXTINF:-1 tvg-name="CCTV2" group-title="央视频道",CCTV2
 http://sagrad.org:8181/3m1080p/cctv2.m3u8
-#EXTINF:-1 tvg-name="CCTV3" group-title="央视频道",CCTV3(720p)
+#EXTINF:-1 tvg-name="CCTV3" group-title="央视频道",CCTV3
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-name="CCTV4" group-title="央视频道",CCTV4
 http://118.193.115.2:9901/tsfile/live/0004_1.m3u8?key=txiptv
@@ -11,55 +11,55 @@ http://118.193.115.2:9901/tsfile/live/0004_1.m3u8?key=txiptv
 http://221.226.51.220:50081/newlive/live/hls/6/live.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" group-title="央视频道",CCTV5+
 http://58.54.146.106:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV6" group-title="央视频道",CCTV6(1080p)
+#EXTINF:-1 tvg-name="CCTV6" group-title="央视频道",CCTV6
 http://173.208.212.130:8181/1080p/cctv6.m3u8
-#EXTINF:-1 tvg-name="CCTV7" group-title="央视频道",CCTV7(720p)
+#EXTINF:-1 tvg-name="CCTV7" group-title="央视频道",CCTV7
 http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-name="CCTV8" group-title="央视频道",CCTV8(1080p)
+#EXTINF:-1 tvg-name="CCTV8" group-title="央视频道",CCTV8
 http://204.12.221.218:8181/3m1080p/cctv8.m3u8
 #EXTINF:-1 tvg-name="CCTV9" group-title="央视频道",CCTV9
 https://xykt-fix.github.io/Y77.m3u8
-#EXTINF:-1 tvg-name="CCTV10" group-title="央视频道",CCTV10(720p)
+#EXTINF:-1 tvg-name="CCTV10" group-title="央视频道",CCTV10
 http://74.91.26.218:82/live/cctv10hd.m3u8
-#EXTINF:-1 tvg-name="CCTV11" group-title="央视频道",CCTV11(720p)
+#EXTINF:-1 tvg-name="CCTV11" group-title="央视频道",CCTV11
 http://74.91.26.218:82/live/cctv11hd.m3u8
-#EXTINF:-1 tvg-name="CCTV12" group-title="央视频道",CCTV12(720p)
+#EXTINF:-1 tvg-name="CCTV12" group-title="央视频道",CCTV12
 http://104.152.209.49:8181/720p/cctv12.m3u8
-#EXTINF:-1 tvg-name="CCTV13" group-title="央视频道",CCTV13(720p)
+#EXTINF:-1 tvg-name="CCTV13" group-title="央视频道",CCTV13
 http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 tvg-name="CCTV14" group-title="央视频道",CCTV14(1080p)
+#EXTINF:-1 tvg-name="CCTV14" group-title="央视频道",CCTV14
 http://sagrad.org:8181/3m1080p/cctv14.m3u8
-#EXTINF:-1 tvg-name="CCTV15" group-title="央视频道",CCTV15(720p)
+#EXTINF:-1 tvg-name="CCTV15" group-title="央视频道",CCTV15
 http://74.91.26.218:82/live/cctv15hd.m3u8
 #EXTINF:-1 tvg-name="CCTV16" group-title="央视频道",CCTV16
 http://183.129.255.66:8480/hls/17/index.m3u8
-#EXTINF:-1 tvg-name="CCTV17" group-title="央视频道",CCTV17(1080p)
+#EXTINF:-1 tvg-name="CCTV17" group-title="央视频道",CCTV17
 http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-梨园" group-title="央视频道",CCTV-梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=135e906734924916abe73a1426489974&wsTime=1795514655
-#EXTINF:-1 tvg-name="CCTV-Billiards" group-title="央视频道",CCTV-Billiards(1080p)
+#EXTINF:-1 tvg-name="CCTV-Billiards" group-title="央视频道",CCTV-Billiards
 http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-CultureofQualitySD" group-title="央视频道",CCTV-CultureofQualitySD(1080p)
+#EXTINF:-1 tvg-name="CCTV-CultureofQualitySD" group-title="央视频道",CCTV-CultureofQualitySD
 http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-Golf&Tennis" group-title="央视频道",CCTV-Golf&Tennis(1080p)
+#EXTINF:-1 tvg-name="CCTV-Golf&Tennis" group-title="央视频道",CCTV-Golf&Tennis
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-Health" group-title="央视频道",CCTV-Health(1080p)
+#EXTINF:-1 tvg-name="CCTV-Health" group-title="央视频道",CCTV-Health
 http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-NostalgiaTheater" group-title="央视频道",CCTV-NostalgiaTheater(1080p)
+#EXTINF:-1 tvg-name="CCTV-NostalgiaTheater" group-title="央视频道",CCTV-NostalgiaTheater
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-StormFootball" group-title="央视频道",CCTV-StormFootball(1080p)
+#EXTINF:-1 tvg-name="CCTV-StormFootball" group-title="央视频道",CCTV-StormFootball
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-StormMusic" group-title="央视频道",CCTV-StormMusic(1080p)
+#EXTINF:-1 tvg-name="CCTV-StormMusic" group-title="央视频道",CCTV-StormMusic
 http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-StormTheater" group-title="央视频道",CCTV-StormTheater(1080p)
+#EXTINF:-1 tvg-name="CCTV-StormTheater" group-title="央视频道",CCTV-StormTheater
 http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-TheFirstTheater" group-title="央视频道",CCTV-TheFirstTheater(1080p)
+#EXTINF:-1 tvg-name="CCTV-TheFirstTheater" group-title="央视频道",CCTV-TheFirstTheater
 http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-Weapon&Technology" group-title="央视频道",CCTV-Weapon&Technology(1080p)
+#EXTINF:-1 tvg-name="CCTV-Weapon&Technology" group-title="央视频道",CCTV-Weapon&Technology
 http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-Women'sFashionSD" group-title="央视频道",CCTV-Women'sFashionSD(1080p)
+#EXTINF:-1 tvg-name="CCTV-Women'sFashionSD" group-title="央视频道",CCTV-Women'sFashionSD
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-WorldGeographySD" group-title="央视频道",CCTV-WorldGeographySD(1080p)
+#EXTINF:-1 tvg-name="CCTV-WorldGeographySD" group-title="央视频道",CCTV-WorldGeographySD
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV+1[Not24/7]" group-title="央视频道",CCTV+1(600p)[Not24/7]
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
@@ -943,15 +943,15 @@ https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=2026112814025162d109b92b0d4ce0a07bd2046ab05ba9&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20261128140251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=171.8.79.254&SecurityKey=20261128140251&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3da6ba1280648b87b0f00356259fea83
 #EXTINF:-1 tvg-name="CGTN西班牙语" group-title="国际频道",CGTN西班牙语
 http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=202611281402516fbd001181044c4287c44d56f43663a0&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139&timestamp=20261128140251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=171.8.79.254&SecurityKey=20261128140251&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a89cb4e7cbe93c222dff291f52825200
-#EXTINF:-1 tvg-name="ABNChina" group-title="海外/国际",ABNChina(720p)
+#EXTINF:-1 tvg-name="ABNChina" group-title="海外/国际",ABNChina
 https://mediaserver.abnvideos.com/streams/abnchina.m3u8
-#EXTINF:-1 tvg-name="AngelTVChinese" group-title="海外/国际",AngelTVChinese(720p)
+#EXTINF:-1 tvg-name="AngelTVChinese" group-title="海外/国际",AngelTVChinese
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
 #EXTINF:-1 tvg-name="AnshunComprehensiveNewsChannel" group-title="海外/国际",AnshunComprehensiveNewsChannel
 https://hplayer1.juyun.tv/camera/154379194.m3u8
 #EXTINF:-1 tvg-name="BaichengTV[Geo-blocked]" group-title="海外/国际",BaichengTV[Geo-blocked]
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
-#EXTINF:-1 tvg-name="BreadTV" group-title="海外/国际",BreadTV(720p)
+#EXTINF:-1 tvg-name="BreadTV" group-title="海外/国际",BreadTV
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 #EXTINF:-1 tvg-name="ChaozhouPublicChannel" group-title="海外/国际",ChaozhouPublicChannel
 http://113.64.146.48:1688/hls/4/index.m3u8
@@ -967,7 +967,7 @@ https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-name="HarbinMovieChannel" group-title="海外/国际",HarbinMovieChannel
 https://stream.hrbtv.net/yspd/playlist.m3u8
-#EXTINF:-1 tvg-name="HebeiTV" group-title="海外/国际",HebeiTV(2160p)
+#EXTINF:-1 tvg-name="HebeiTV" group-title="海外/国际",HebeiTV
 https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-name="HunanEconomyChannel" group-title="海外/国际",HunanEconomyChannel
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
@@ -985,7 +985,7 @@ https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 #EXTINF:-1 tvg-name="LanzhouCulture&TourismChannel" group-title="海外/国际",LanzhouCulture&TourismChannel
 https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
-#EXTINF:-1 tvg-name="NeiMonggolTV" group-title="海外/国际",NeiMonggolTV(960p)
+#EXTINF:-1 tvg-name="NeiMonggolTV" group-title="海外/国际",NeiMonggolTV
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
 #EXTINF:-1 tvg-name="QTV-2" group-title="海外/国际",QTV-2
 http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
@@ -993,11 +993,11 @@ http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
 http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 #EXTINF:-1 tvg-name="SipingTV" group-title="海外/国际",SipingTV
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
-#EXTINF:-1 tvg-name="TonghuaTV" group-title="海外/国际",TonghuaTV(1080p)
+#EXTINF:-1 tvg-name="TonghuaTV" group-title="海外/国际",TonghuaTV
 http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
-#EXTINF:-1 tvg-name="TVBRICSChinese" group-title="海外/国际",TVBRICSChinese(1080p)
+#EXTINF:-1 tvg-name="TVBRICSChinese" group-title="海外/国际",TVBRICSChinese
 https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
-#EXTINF:-1 tvg-name="VoATVChina" group-title="海外/国际",VoATVChina(1080p)
+#EXTINF:-1 tvg-name="VoATVChina" group-title="海外/国际",VoATVChina
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 #EXTINF:-1 tvg-name="XinjiangTV8" group-title="海外/国际",XinjiangTV8
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
