@@ -3,7 +3,7 @@
     {
       "name": "精选直播源",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/xfhgzxf/79884@main/live.m3u",
+      "url": "./live.m3u",
       "playerType": 1,
       "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
       "ua": "okhttp/3.15"
