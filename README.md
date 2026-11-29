@@ -6,21 +6,31 @@
 
 ## 直接引用
 
+主地址（反代 raw，更新即时）：
+
 ```
-https://cdn.jsdelivr.net/gh/xfhgzxf/79884@main/live.m3u     # 直播源
-https://cdn.jsdelivr.net/gh/xfhgzxf/79884@main/epg.xml      # 节目单（XMLTV）
+https://gh-proxy.com/https://raw.githubusercontent.com/xfhgzxf/79884/main/live.m3u     # 直播源
+https://gh-proxy.com/https://raw.githubusercontent.com/xfhgzxf/79884/main/epg.xml      # 节目单
 ```
 
-备用地址（jsDelivr 不可用时）：
+备用（GitHub 官方 raw，国内可能被墙）：
 
 ```
 https://raw.githubusercontent.com/xfhgzxf/79884/main/live.m3u
 https://raw.githubusercontent.com/xfhgzxf/79884/main/epg.xml
 ```
 
+jsDelivr（速度好，但分支缓存滞后，更新后可能数小时到数天仍返回旧版）：
+
+```
+https://cdn.jsdelivr.net/gh/xfhgzxf/79884@main/live.m3u
+https://cdn.jsdelivr.net/gh/xfhgzxf/79884@main/epg.xml
+```
+
 ## 用法
 
 - 播放器「直播源 / 列表订阅」里填上面 live.m3u 的地址；EPG 订阅选 XML 格式填 epg.xml。
+- 列表更新后 jsDelivr 分支地址可能仍是旧版；要求即时生效就用上面 gh-proxy 主地址。
 - 格式：m3u（首行 `#EXTM3U`，带 `group-title` 分组与 `tvg-name`）。
 - 节目单只包含列表里实际存在的频道，由公开 XMLTV 数据裁剪生成。
 
