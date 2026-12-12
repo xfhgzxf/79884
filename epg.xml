@@ -150,6 +150,9 @@
 <channel id="新疆卫视">
 		<display-name lang="zh">新疆卫视</display-name>
 	</channel>
+<channel id="梨园">
+		<display-name lang="zh">梨园</display-name>
+	</channel>
 <channel id="江苏卫视">
 		<display-name lang="zh">江苏卫视</display-name>
 	</channel>
@@ -197,6 +200,9 @@
 	</channel>
 <channel id="重庆卫视">
 		<display-name lang="zh">重庆卫视</display-name>
+	</channel>
+<channel id="金鹰卡通">
+		<display-name lang="zh">金鹰卡通</display-name>
 	</channel>
 <channel id="陕西卫视">
 		<display-name lang="zh">陕西卫视</display-name>
@@ -49727,6 +49733,321 @@
 <programme channel="新疆卫视" start="20261213235400 +0800" stop="20261214000000 +0800">
 		<title lang="zh">健康公开课</title>
 	</programme>
+<programme channel="梨园" start="20261206000000 +0800" stop="20261206000500 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261206000500 +0800" stop="20261206022600 +0800">
+		<title lang="zh">越调:诸葛亮吊孝-申凤梅</title>
+	</programme>
+<programme channel="梨园" start="20261206022600 +0800" stop="20261206044000 +0800">
+		<title lang="zh">豫剧:三哭殿-唐喜成</title>
+	</programme>
+<programme channel="梨园" start="20261206044000 +0800" stop="20261206065400 +0800">
+		<title lang="zh">豫剧:朝阳沟-王善朴、魏云</title>
+	</programme>
+<programme channel="梨园" start="20261206065400 +0800" stop="20261206090800 +0800">
+		<title lang="zh">豫剧:三哭殿-唐喜成</title>
+	</programme>
+<programme channel="梨园" start="20261206090800 +0800" stop="20261206112300 +0800">
+		<title lang="zh">越调:诸葛亮吊孝-申凤梅</title>
+	</programme>
+<programme channel="梨园" start="20261206112300 +0800" stop="20261206125300 +0800">
+		<title lang="zh">文广征南</title>
+	</programme>
+<programme channel="梨园" start="20261206125300 +0800" stop="20261206153700 +0800">
+		<title lang="zh">豫剧:朝阳沟-王善朴、魏云</title>
+	</programme>
+<programme channel="梨园" start="20261206125300 +0800" stop="20261206153700 +0800">
+		<title lang="zh">豫剧:朝阳沟-王善朴、魏云</title>
+	</programme>
+<programme channel="梨园" start="20261206153700 +0800" stop="20261206175200 +0800">
+		<title lang="zh">京剧:龙凤呈祥</title>
+	</programme>
+<programme channel="梨园" start="20261206175200 +0800" stop="20261206184200 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261206184200 +0800" stop="20261206212600 +0800">
+		<title lang="zh">豫剧:大祭桩-虎美玲</title>
+	</programme>
+<programme channel="梨园" start="20261206212600 +0800" stop="20261206234000 +0800">
+		<title lang="zh">曲剧:四郎探母-周少军</title>
+	</programme>
+<programme channel="梨园" start="20261206234000 +0800" stop="20261207000500 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261207000500 +0800" stop="20261207022600 +0800">
+		<title lang="zh">京剧:龙凤呈祥</title>
+	</programme>
+<programme channel="梨园" start="20261207000500 +0800" stop="20261207022600 +0800">
+		<title lang="zh">京剧:龙凤呈祥</title>
+	</programme>
+<programme channel="梨园" start="20261207022600 +0800" stop="20261207044000 +0800">
+		<title lang="zh">豫剧:大祭桩-虎美玲</title>
+	</programme>
+<programme channel="梨园" start="20261207044000 +0800" stop="20261207065400 +0800">
+		<title lang="zh">曲剧:四郎探母-周少军</title>
+	</programme>
+<programme channel="梨园" start="20261207065400 +0800" stop="20261207090800 +0800">
+		<title lang="zh">豫剧:大祭桩-虎美玲</title>
+	</programme>
+<programme channel="梨园" start="20261207090800 +0800" stop="20261207112300 +0800">
+		<title lang="zh">京剧:龙凤呈祥</title>
+	</programme>
+<programme channel="梨园" start="20261207112300 +0800" stop="20261207125300 +0800">
+		<title lang="zh">文广征南</title>
+	</programme>
+<programme channel="梨园" start="20261207125300 +0800" stop="20261207153700 +0800">
+		<title lang="zh">曲剧:四郎探母-周少军</title>
+	</programme>
+<programme channel="梨园" start="20261207153700 +0800" stop="20261207175200 +0800">
+		<title lang="zh">豫剧:五女拜寿-孙鸿雁</title>
+	</programme>
+<programme channel="梨园" start="20261207175200 +0800" stop="20261207184200 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261207184200 +0800" stop="20261207212600 +0800">
+		<title lang="zh">豫剧:狸猫换太子</title>
+	</programme>
+<programme channel="梨园" start="20261207212600 +0800" stop="20261207234000 +0800">
+		<title lang="zh">曲剧:阿Q与孔乙己-杨帅学</title>
+	</programme>
+<programme channel="梨园" start="20261207234000 +0800" stop="20261208000500 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261208000500 +0800" stop="20261208022600 +0800">
+		<title lang="zh">豫剧:五女拜寿-孙鸿雁</title>
+	</programme>
+<programme channel="梨园" start="20261208000500 +0800" stop="20261208022600 +0800">
+		<title lang="zh">豫剧:五女拜寿-孙鸿雁</title>
+	</programme>
+<programme channel="梨园" start="20261208022600 +0800" stop="20261208044000 +0800">
+		<title lang="zh">豫剧:狸猫换太子</title>
+	</programme>
+<programme channel="梨园" start="20261208044000 +0800" stop="20261208065400 +0800">
+		<title lang="zh">曲剧:阿Q与孔乙己-杨帅学</title>
+	</programme>
+<programme channel="梨园" start="20261208065400 +0800" stop="20261208090800 +0800">
+		<title lang="zh">豫剧:狸猫换太子</title>
+	</programme>
+<programme channel="梨园" start="20261208090800 +0800" stop="20261208112300 +0800">
+		<title lang="zh">豫剧:五女拜寿-孙鸿雁</title>
+	</programme>
+<programme channel="梨园" start="20261208112300 +0800" stop="20261208125300 +0800">
+		<title lang="zh">文广征南</title>
+	</programme>
+<programme channel="梨园" start="20261208125300 +0800" stop="20261208153700 +0800">
+		<title lang="zh">曲剧:阿Q与孔乙己-杨帅学</title>
+	</programme>
+<programme channel="梨园" start="20261208153700 +0800" stop="20261208175200 +0800">
+		<title lang="zh">豫剧:樊粹庭</title>
+	</programme>
+<programme channel="梨园" start="20261208175200 +0800" stop="20261208184200 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261208184200 +0800" stop="20261208212600 +0800">
+		<title lang="zh">豫剧:狸猫换太子</title>
+	</programme>
+<programme channel="梨园" start="20261208212600 +0800" stop="20261208234000 +0800">
+		<title lang="zh">豫剧:七品芝麻官-金不换</title>
+	</programme>
+<programme channel="梨园" start="20261208234000 +0800" stop="20261209000500 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261209000500 +0800" stop="20261209022600 +0800">
+		<title lang="zh">豫剧:樊粹庭</title>
+	</programme>
+<programme channel="梨园" start="20261209000500 +0800" stop="20261209022600 +0800">
+		<title lang="zh">豫剧:樊粹庭</title>
+	</programme>
+<programme channel="梨园" start="20261209022600 +0800" stop="20261209044000 +0800">
+		<title lang="zh">豫剧:狸猫换太子</title>
+	</programme>
+<programme channel="梨园" start="20261209044000 +0800" stop="20261209065400 +0800">
+		<title lang="zh">豫剧:七品芝麻官-金不换</title>
+	</programme>
+<programme channel="梨园" start="20261209065400 +0800" stop="20261209090800 +0800">
+		<title lang="zh">豫剧:狸猫换太子</title>
+	</programme>
+<programme channel="梨园" start="20261209090800 +0800" stop="20261209112300 +0800">
+		<title lang="zh">豫剧:樊粹庭</title>
+	</programme>
+<programme channel="梨园" start="20261209112300 +0800" stop="20261209125300 +0800">
+		<title lang="zh">文广征南</title>
+	</programme>
+<programme channel="梨园" start="20261209125300 +0800" stop="20261209153700 +0800">
+		<title lang="zh">豫剧:七品芝麻官-金不换</title>
+	</programme>
+<programme channel="梨园" start="20261209153700 +0800" stop="20261209175200 +0800">
+		<title lang="zh">评剧:御河桥</title>
+	</programme>
+<programme channel="梨园" start="20261209175200 +0800" stop="20261209184200 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261209184200 +0800" stop="20261209212600 +0800">
+		<title lang="zh">豫剧:狸猫换太子</title>
+	</programme>
+<programme channel="梨园" start="20261209212600 +0800" stop="20261209234000 +0800">
+		<title lang="zh">太康道情:王钝-罗爱华</title>
+	</programme>
+<programme channel="梨园" start="20261209234000 +0800" stop="20261210000500 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261210000500 +0800" stop="20261210022600 +0800">
+		<title lang="zh">评剧:御河桥</title>
+	</programme>
+<programme channel="梨园" start="20261210022600 +0800" stop="20261210044000 +0800">
+		<title lang="zh">豫剧:狸猫换太子</title>
+	</programme>
+<programme channel="梨园" start="20261210044000 +0800" stop="20261210065400 +0800">
+		<title lang="zh">太康道情:王钝-罗爱华</title>
+	</programme>
+<programme channel="梨园" start="20261210065400 +0800" stop="20261210090800 +0800">
+		<title lang="zh">豫剧:狸猫换太子</title>
+	</programme>
+<programme channel="梨园" start="20261210090800 +0800" stop="20261210112300 +0800">
+		<title lang="zh">评剧:御河桥</title>
+	</programme>
+<programme channel="梨园" start="20261210112300 +0800" stop="20261210125300 +0800">
+		<title lang="zh">大宋金鸠记</title>
+	</programme>
+<programme channel="梨园" start="20261210125300 +0800" stop="20261210153700 +0800">
+		<title lang="zh">太康道情:王钝-罗爱华</title>
+	</programme>
+<programme channel="梨园" start="20261210125300 +0800" stop="20261210153700 +0800">
+		<title lang="zh">太康道情:王钝-罗爱华</title>
+	</programme>
+<programme channel="梨园" start="20261210153700 +0800" stop="20261210175200 +0800">
+		<title lang="zh">京剧:霸王别姬</title>
+	</programme>
+<programme channel="梨园" start="20261210175200 +0800" stop="20261210184200 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261210184200 +0800" stop="20261210212600 +0800">
+		<title lang="zh">越调:大明朱元璋-赵艳林</title>
+	</programme>
+<programme channel="梨园" start="20261210212600 +0800" stop="20261210234000 +0800">
+		<title lang="zh">豫剧:下陈州-兰力</title>
+	</programme>
+<programme channel="梨园" start="20261210234000 +0800" stop="20261211000500 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261211000500 +0800" stop="20261211022600 +0800">
+		<title lang="zh">京剧:霸王别姬</title>
+	</programme>
+<programme channel="梨园" start="20261211000500 +0800" stop="20261211022600 +0800">
+		<title lang="zh">京剧:霸王别姬</title>
+	</programme>
+<programme channel="梨园" start="20261211022600 +0800" stop="20261211044000 +0800">
+		<title lang="zh">越调:大明朱元璋-赵艳林</title>
+	</programme>
+<programme channel="梨园" start="20261211044000 +0800" stop="20261211065400 +0800">
+		<title lang="zh">豫剧:下陈州-兰力</title>
+	</programme>
+<programme channel="梨园" start="20261211065400 +0800" stop="20261211090800 +0800">
+		<title lang="zh">越调:大明朱元璋-赵艳林</title>
+	</programme>
+<programme channel="梨园" start="20261211090800 +0800" stop="20261211112300 +0800">
+		<title lang="zh">京剧:霸王别姬</title>
+	</programme>
+<programme channel="梨园" start="20261211112300 +0800" stop="20261211125300 +0800">
+		<title lang="zh">大宋金鸠记</title>
+	</programme>
+<programme channel="梨园" start="20261211125300 +0800" stop="20261211153700 +0800">
+		<title lang="zh">豫剧:下陈州-兰力</title>
+	</programme>
+<programme channel="梨园" start="20261211153700 +0800" stop="20261211175200 +0800">
+		<title lang="zh">丝弦:八郎刺银宗</title>
+	</programme>
+<programme channel="梨园" start="20261211175200 +0800" stop="20261211184200 +0800">
+		<title lang="zh">名家讲戏</title>
+	</programme>
+<programme channel="梨园" start="20261211184200 +0800" stop="20261211212600 +0800">
+		<title lang="zh">豫剧:贞观家事-贾廷聚</title>
+	</programme>
+<programme channel="梨园" start="20261211212600 +0800" stop="20261211234000 +0800">
+		<title lang="zh">曲剧:荆钗记-张新芳</title>
+	</programme>
+<programme channel="梨园" start="20261211234000 +0800" stop="20261212000500 +0800">
+		<title lang="zh">名家讲戏</title>
+	</programme>
+<programme channel="梨园" start="20261212000500 +0800" stop="20261212022600 +0800">
+		<title lang="zh">丝弦:八郎刺银宗</title>
+	</programme>
+<programme channel="梨园" start="20261212000500 +0800" stop="20261212022600 +0800">
+		<title lang="zh">丝弦:八郎刺银宗</title>
+	</programme>
+<programme channel="梨园" start="20261212022600 +0800" stop="20261212044000 +0800">
+		<title lang="zh">豫剧:贞观家事-贾廷聚</title>
+	</programme>
+<programme channel="梨园" start="20261212044000 +0800" stop="20261212065400 +0800">
+		<title lang="zh">曲剧:荆钗记-张新芳</title>
+	</programme>
+<programme channel="梨园" start="20261212065400 +0800" stop="20261212090800 +0800">
+		<title lang="zh">豫剧:贞观家事-贾廷聚</title>
+	</programme>
+<programme channel="梨园" start="20261212090800 +0800" stop="20261212112300 +0800">
+		<title lang="zh">丝弦:八郎刺银宗</title>
+	</programme>
+<programme channel="梨园" start="20261212112300 +0800" stop="20261212125300 +0800">
+		<title lang="zh">大宋金鸠记</title>
+	</programme>
+<programme channel="梨园" start="20261212125300 +0800" stop="20261212153700 +0800">
+		<title lang="zh">曲剧:荆钗记-张新芳</title>
+	</programme>
+<programme channel="梨园" start="20261212153700 +0800" stop="20261212175200 +0800">
+		<title lang="zh">秦腔:许铁堂</title>
+	</programme>
+<programme channel="梨园" start="20261212175200 +0800" stop="20261212184200 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261212184200 +0800" stop="20261212212600 +0800">
+		<title lang="zh">越调:火焚绣楼-毛爱莲</title>
+	</programme>
+<programme channel="梨园" start="20261212212600 +0800" stop="20261212234000 +0800">
+		<title lang="zh">豫剧:焦裕禄-贾文龙</title>
+	</programme>
+<programme channel="梨园" start="20261212234000 +0800" stop="20261213000500 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261213000500 +0800" stop="20261213022600 +0800">
+		<title lang="zh">秦腔:许铁堂</title>
+	</programme>
+<programme channel="梨园" start="20261213000500 +0800" stop="20261213022600 +0800">
+		<title lang="zh">秦腔:许铁堂</title>
+	</programme>
+<programme channel="梨园" start="20261213022600 +0800" stop="20261213044000 +0800">
+		<title lang="zh">越调:火焚绣楼-毛爱莲</title>
+	</programme>
+<programme channel="梨园" start="20261213044000 +0800" stop="20261213065400 +0800">
+		<title lang="zh">豫剧:焦裕禄-贾文龙</title>
+	</programme>
+<programme channel="梨园" start="20261213065400 +0800" stop="20261213090800 +0800">
+		<title lang="zh">越调:火焚绣楼-毛爱莲</title>
+	</programme>
+<programme channel="梨园" start="20261213090800 +0800" stop="20261213112300 +0800">
+		<title lang="zh">秦腔:许铁堂</title>
+	</programme>
+<programme channel="梨园" start="20261213112300 +0800" stop="20261213125300 +0800">
+		<title lang="zh">大宋金鸠记</title>
+	</programme>
+<programme channel="梨园" start="20261213125300 +0800" stop="20261213153700 +0800">
+		<title lang="zh">豫剧:焦裕禄-贾文龙</title>
+	</programme>
+<programme channel="梨园" start="20261213153700 +0800" stop="20261213175200 +0800">
+		<title lang="zh">京剧:伯温轶事</title>
+	</programme>
+<programme channel="梨园" start="20261213175200 +0800" stop="20261213184200 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
+<programme channel="梨园" start="20261213184200 +0800" stop="20261213212600 +0800">
+		<title lang="zh">豫剧:穆杨会-朱巧云</title>
+	</programme>
+<programme channel="梨园" start="20261213212600 +0800" stop="20261213234000 +0800">
+		<title lang="zh">豫剧:林冲</title>
+	</programme>
+<programme channel="梨园" start="20261213234000 +0800" stop="20261214000500 +0800">
+		<title lang="zh">唱段欣赏</title>
+	</programme>
 <programme channel="江苏卫视" start="20261206021900 +0800" stop="20261206030700 +0800">
 		<title lang="zh">子夜外卖</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -68620,6 +68941,1774 @@
 	</programme>
 <programme channel="重庆卫视" start="20261214003800 +0800" stop="20261214014400 +0800">
 		<title lang="zh">中国故事</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206070000 +0800" stop="20261206070200 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206070200 +0800" stop="20261206071200 +0800">
+		<title lang="zh">海底小纵队Ⅺ(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206071200 +0800" stop="20261206072300 +0800">
+		<title lang="zh">海底小纵队Ⅺ(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206072300 +0800" stop="20261206073300 +0800">
+		<title lang="zh">海底小纵队Ⅺ(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206073300 +0800" stop="20261206074400 +0800">
+		<title lang="zh">海底小纵队Ⅺ(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206074400 +0800" stop="20261206075500 +0800">
+		<title lang="zh">海底小纵队Ⅺ(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206075500 +0800" stop="20261206080700 +0800">
+		<title lang="zh">萌鸡小队Ⅵ(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206080700 +0800" stop="20261206082000 +0800">
+		<title lang="zh">萌鸡小队Ⅵ(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206082000 +0800" stop="20261206083300 +0800">
+		<title lang="zh">萌鸡小队Ⅵ(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206083300 +0800" stop="20261206084600 +0800">
+		<title lang="zh">萌鸡小队Ⅵ(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206084600 +0800" stop="20261206085900 +0800">
+		<title lang="zh">萌鸡小队Ⅵ(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206085900 +0800" stop="20261206091200 +0800">
+		<title lang="zh">萌鸡小队Ⅵ(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206091200 +0800" stop="20261206092500 +0800">
+		<title lang="zh">萌鸡小队Ⅵ(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206092500 +0800" stop="20261206110000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206160000 +0800" stop="20261206161200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206161200 +0800" stop="20261206162400 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206162400 +0800" stop="20261206163600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206163600 +0800" stop="20261206164800 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206164800 +0800" stop="20261206170000 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206170000 +0800" stop="20261206170400 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206170400 +0800" stop="20261206171400 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206171400 +0800" stop="20261206172500 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206172500 +0800" stop="20261206173600 +0800">
+		<title lang="zh">彩虹护卫队-生肖星宝(22)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206173600 +0800" stop="20261206174800 +0800">
+		<title lang="zh">彩虹护卫队-生肖星宝(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206174800 +0800" stop="20261206180000 +0800">
+		<title lang="zh">彩虹护卫队-生肖星宝(24)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206213500 +0800" stop="20261206214600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206214600 +0800" stop="20261206215700 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206215700 +0800" stop="20261206220800 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206220800 +0800" stop="20261206221900 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206221900 +0800" stop="20261206223000 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206223000 +0800" stop="20261206224100 +0800">
+		<title lang="zh">喜羊羊与灰太狼之古古怪界有古怪</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206224100 +0800" stop="20261206225200 +0800">
+		<title lang="zh">喜羊羊与灰太狼之古古怪界有古怪</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206225200 +0800" stop="20261206230300 +0800">
+		<title lang="zh">喜羊羊与灰太狼之古古怪界有古怪</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206230300 +0800" stop="20261206231500 +0800">
+		<title lang="zh">喜羊羊与灰太狼之古古怪界有古怪</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206231500 +0800" stop="20261206232600 +0800">
+		<title lang="zh">喜羊羊与灰太狼之古古怪界有古怪</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206232600 +0800" stop="20261206233700 +0800">
+		<title lang="zh">喜羊羊与灰太狼之古古怪界有古怪</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206233700 +0800" stop="20261206234800 +0800">
+		<title lang="zh">喜羊羊与灰太狼之古古怪界有古怪</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261206234800 +0800" stop="20261207000000 +0800">
+		<title lang="zh">喜羊羊与灰太狼之古古怪界有古怪</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207000000 +0800" stop="20261207070000 +0800">
+		<title lang="zh">亲亲大D剧场</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207070000 +0800" stop="20261207070300 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207073500 +0800" stop="20261207100000 +0800">
+		<title lang="zh">宾果连连看</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207100000 +0800" stop="20261207110000 +0800">
+		<title lang="zh">宾果连连看</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207110000 +0800" stop="20261207120000 +0800">
+		<title lang="zh">宾果连连看</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207120000 +0800" stop="20261207120500 +0800">
+		<title lang="zh">萌友请就位</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207120500 +0800" stop="20261207143000 +0800">
+		<title lang="zh">叽哩咕噜午间剧场</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207120500 +0800" stop="20261207143000 +0800">
+		<title lang="zh">叽哩咕噜午间剧场</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207160000 +0800" stop="20261207161200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207161200 +0800" stop="20261207162400 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207162400 +0800" stop="20261207163600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207163600 +0800" stop="20261207164800 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207164800 +0800" stop="20261207170000 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207170000 +0800" stop="20261207170800 +0800">
+		<title lang="zh">麦咭儿歌、麦咭播报堂</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207170800 +0800" stop="20261207171600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207171600 +0800" stop="20261207172500 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207172500 +0800" stop="20261207173500 +0800">
+		<title lang="zh">彩虹护卫队-生肖星宝(25)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207173500 +0800" stop="20261207174500 +0800">
+		<title lang="zh">彩虹护卫队-生肖星宝(26)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207200000 +0800" stop="20261207201000 +0800">
+		<title lang="zh">咖宝车神之星卫战队(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207212500 +0800" stop="20261207214000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207214000 +0800" stop="20261207215500 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261207215500 +0800" stop="20261207221000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208070000 +0800" stop="20261208070300 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208160000 +0800" stop="20261208161200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(21)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208161200 +0800" stop="20261208162400 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(22)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208162400 +0800" stop="20261208163600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208163600 +0800" stop="20261208164800 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(24)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208164800 +0800" stop="20261208170000 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(25)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208170000 +0800" stop="20261208170800 +0800">
+		<title lang="zh">麦咭儿歌、麦咭播报堂</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208170800 +0800" stop="20261208171600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208171600 +0800" stop="20261208172500 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208200000 +0800" stop="20261208201000 +0800">
+		<title lang="zh">咖宝车神之星卫战队(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208212500 +0800" stop="20261208214000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208214000 +0800" stop="20261208215500 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261208215500 +0800" stop="20261208221000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209000000 +0800" stop="20261209001300 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209001300 +0800" stop="20261209002600 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209002600 +0800" stop="20261209003900 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209003900 +0800" stop="20261209005200 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209005200 +0800" stop="20261209010500 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209010500 +0800" stop="20261209011800 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209011800 +0800" stop="20261209013100 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209013100 +0800" stop="20261209014400 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209014400 +0800" stop="20261209015800 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209015800 +0800" stop="20261209021100 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209021100 +0800" stop="20261209022400 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209022400 +0800" stop="20261209023700 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209023700 +0800" stop="20261209025000 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209025000 +0800" stop="20261209030300 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209030300 +0800" stop="20261209031600 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209031600 +0800" stop="20261209032900 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209032900 +0800" stop="20261209034200 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209034200 +0800" stop="20261209035600 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209035600 +0800" stop="20261209040900 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209040900 +0800" stop="20261209042200 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209042200 +0800" stop="20261209043500 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(21)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209043500 +0800" stop="20261209044800 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(22)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209044800 +0800" stop="20261209050100 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209050100 +0800" stop="20261209051400 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(24)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209051400 +0800" stop="20261209052700 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(25)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209052700 +0800" stop="20261209054100 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(26)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209054100 +0800" stop="20261209055400 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209055400 +0800" stop="20261209060700 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209060700 +0800" stop="20261209062000 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209062000 +0800" stop="20261209063300 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209063300 +0800" stop="20261209064600 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209064600 +0800" stop="20261209070000 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209070000 +0800" stop="20261209070300 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209160000 +0800" stop="20261209161200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅸ(26)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209161200 +0800" stop="20261209162400 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209162400 +0800" stop="20261209163600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209163600 +0800" stop="20261209164800 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209164800 +0800" stop="20261209170000 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209170000 +0800" stop="20261209170800 +0800">
+		<title lang="zh">麦咭儿歌、麦咭播报堂</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209170800 +0800" stop="20261209171600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209171600 +0800" stop="20261209172500 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209200000 +0800" stop="20261209201000 +0800">
+		<title lang="zh">咖宝车神之星卫战队(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209212500 +0800" stop="20261209214000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209214000 +0800" stop="20261209215500 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261209215500 +0800" stop="20261209221000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210070000 +0800" stop="20261210070300 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210160000 +0800" stop="20261210161200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210161200 +0800" stop="20261210162400 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210162400 +0800" stop="20261210163600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210163600 +0800" stop="20261210164800 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210164800 +0800" stop="20261210170000 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210170000 +0800" stop="20261210170800 +0800">
+		<title lang="zh">麦咭儿歌、麦咭播报堂</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210170800 +0800" stop="20261210171600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210171600 +0800" stop="20261210172500 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210200000 +0800" stop="20261210201000 +0800">
+		<title lang="zh">咖宝车神之星卫战队(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210212500 +0800" stop="20261210214000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210214000 +0800" stop="20261210215500 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261210215500 +0800" stop="20261210221000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211070000 +0800" stop="20261211070300 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211070300 +0800" stop="20261211071100 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211071100 +0800" stop="20261211071900 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211071900 +0800" stop="20261211072700 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211072700 +0800" stop="20261211073500 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211073500 +0800" stop="20261211074300 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211074300 +0800" stop="20261211075100 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211075100 +0800" stop="20261211080000 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211080000 +0800" stop="20261211081300 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211081300 +0800" stop="20261211082600 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211082600 +0800" stop="20261211083900 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211083900 +0800" stop="20261211085200 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211085200 +0800" stop="20261211090500 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211090500 +0800" stop="20261211091800 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211091800 +0800" stop="20261211093100 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211093100 +0800" stop="20261211094400 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211094400 +0800" stop="20261211095700 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211095700 +0800" stop="20261211101000 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211101000 +0800" stop="20261211102300 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211102300 +0800" stop="20261211103600 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211103600 +0800" stop="20261211105000 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211105000 +0800" stop="20261211105500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211105500 +0800" stop="20261211110000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211110000 +0800" stop="20261211110500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211110500 +0800" stop="20261211111000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211111000 +0800" stop="20261211111500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211111500 +0800" stop="20261211112000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211112000 +0800" stop="20261211112500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211112500 +0800" stop="20261211113000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211113000 +0800" stop="20261211113500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211113500 +0800" stop="20261211114000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211114000 +0800" stop="20261211114500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211114500 +0800" stop="20261211115000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211115000 +0800" stop="20261211115500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211115500 +0800" stop="20261211120000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211120000 +0800" stop="20261211120500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211120500 +0800" stop="20261211121000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211121000 +0800" stop="20261211121500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211121500 +0800" stop="20261211122000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211122000 +0800" stop="20261211122500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211122500 +0800" stop="20261211123000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211123000 +0800" stop="20261211123500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211123500 +0800" stop="20261211124000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211124000 +0800" stop="20261211124500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211124500 +0800" stop="20261211125000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211125000 +0800" stop="20261211125500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211125500 +0800" stop="20261211130000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211130000 +0800" stop="20261211130800 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211130800 +0800" stop="20261211131600 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211131600 +0800" stop="20261211132400 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211132400 +0800" stop="20261211133200 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211132400 +0800" stop="20261211133200 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211133200 +0800" stop="20261211134000 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211134000 +0800" stop="20261211134900 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211134900 +0800" stop="20261211135700 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211135700 +0800" stop="20261211140500 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211140500 +0800" stop="20261211141300 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211141300 +0800" stop="20261211142100 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211142100 +0800" stop="20261211142900 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211142900 +0800" stop="20261211143800 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211143800 +0800" stop="20261211144600 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211144600 +0800" stop="20261211145400 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211145400 +0800" stop="20261211150200 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211150200 +0800" stop="20261211151000 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211151000 +0800" stop="20261211151800 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211151800 +0800" stop="20261211152700 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211152700 +0800" stop="20261211153500 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211153500 +0800" stop="20261211154300 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211154300 +0800" stop="20261211155100 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(21)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211155100 +0800" stop="20261211160000 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(22)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211160000 +0800" stop="20261211161200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211161200 +0800" stop="20261211162400 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211162400 +0800" stop="20261211163600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211163600 +0800" stop="20261211164800 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211164800 +0800" stop="20261211170000 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211170000 +0800" stop="20261211170800 +0800">
+		<title lang="zh">麦咭儿歌、麦咭小剧场</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211170800 +0800" stop="20261211171600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211171600 +0800" stop="20261211172500 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211172500 +0800" stop="20261211172900 +0800">
+		<title lang="zh">奶龙搞怪大作战(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211172900 +0800" stop="20261211173300 +0800">
+		<title lang="zh">奶龙搞怪大作战(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211173300 +0800" stop="20261211173800 +0800">
+		<title lang="zh">奶龙搞怪大作战(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211173800 +0800" stop="20261211174200 +0800">
+		<title lang="zh">奶龙搞怪大作战(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211174200 +0800" stop="20261211174600 +0800">
+		<title lang="zh">奶龙搞怪大作战(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211174600 +0800" stop="20261211175100 +0800">
+		<title lang="zh">奶龙搞怪大作战(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211175100 +0800" stop="20261211175500 +0800">
+		<title lang="zh">奶龙搞怪大作战(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211175500 +0800" stop="20261211180000 +0800">
+		<title lang="zh">奶龙搞怪大作战(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211200000 +0800" stop="20261211201200 +0800">
+		<title lang="zh">酷卡指环车神(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211201200 +0800" stop="20261211202500 +0800">
+		<title lang="zh">咖宝车神之星卫战队(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211202500 +0800" stop="20261211202900 +0800">
+		<title lang="zh">奶龙搞怪大作战(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211202900 +0800" stop="20261211203300 +0800">
+		<title lang="zh">奶龙搞怪大作战(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211203300 +0800" stop="20261211203700 +0800">
+		<title lang="zh">奶龙搞怪大作战(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211203700 +0800" stop="20261211204100 +0800">
+		<title lang="zh">奶龙搞怪大作战(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211204100 +0800" stop="20261211204500 +0800">
+		<title lang="zh">奶龙搞怪大作战(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211204500 +0800" stop="20261211204900 +0800">
+		<title lang="zh">奶龙搞怪大作战(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211204900 +0800" stop="20261211205300 +0800">
+		<title lang="zh">奶龙搞怪大作战(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211205300 +0800" stop="20261211205700 +0800">
+		<title lang="zh">奶龙搞怪大作战(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211205700 +0800" stop="20261211210100 +0800">
+		<title lang="zh">奶龙搞怪大作战(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211210100 +0800" stop="20261211210500 +0800">
+		<title lang="zh">奶龙搞怪大作战(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211210500 +0800" stop="20261211210900 +0800">
+		<title lang="zh">奶龙搞怪大作战(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211210900 +0800" stop="20261211211300 +0800">
+		<title lang="zh">奶龙搞怪大作战(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211211300 +0800" stop="20261211211700 +0800">
+		<title lang="zh">奶龙搞怪大作战(21)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211211700 +0800" stop="20261211212100 +0800">
+		<title lang="zh">奶龙搞怪大作战(22)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211212100 +0800" stop="20261211212500 +0800">
+		<title lang="zh">奶龙搞怪大作战(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211212500 +0800" stop="20261211214000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211214000 +0800" stop="20261211215500 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211215500 +0800" stop="20261211221000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211221000 +0800" stop="20261211235000 +0800">
+		<title lang="zh">喜羊羊与灰太狼之异国破晓</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211235000 +0800" stop="20261211235200 +0800">
+		<title lang="zh">奶龙搞怪大作战(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211235200 +0800" stop="20261211235500 +0800">
+		<title lang="zh">奶龙搞怪大作战(24)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211235500 +0800" stop="20261211235700 +0800">
+		<title lang="zh">奶龙搞怪大作战(25)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261211235700 +0800" stop="20261212000000 +0800">
+		<title lang="zh">奶龙搞怪大作战(26)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212070000 +0800" stop="20261212070300 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212070300 +0800" stop="20261212071100 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212071100 +0800" stop="20261212071900 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212071900 +0800" stop="20261212072700 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212072700 +0800" stop="20261212073500 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212073500 +0800" stop="20261212074300 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212074300 +0800" stop="20261212075100 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212075100 +0800" stop="20261212080000 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212080000 +0800" stop="20261212081300 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212081300 +0800" stop="20261212082600 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212082600 +0800" stop="20261212083900 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212083900 +0800" stop="20261212085200 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212085200 +0800" stop="20261212090500 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212090500 +0800" stop="20261212091800 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212091800 +0800" stop="20261212093100 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212093100 +0800" stop="20261212094400 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(21)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212094400 +0800" stop="20261212095700 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(22)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212095700 +0800" stop="20261212101000 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212101000 +0800" stop="20261212102300 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(24)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212102300 +0800" stop="20261212103600 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(25)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212103600 +0800" stop="20261212105000 +0800">
+		<title lang="zh">奇妙萌可之魔法甜心(26)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212105000 +0800" stop="20261212105500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212105500 +0800" stop="20261212110000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212110000 +0800" stop="20261212110500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212110500 +0800" stop="20261212111000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212111000 +0800" stop="20261212111500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212111500 +0800" stop="20261212112000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212112000 +0800" stop="20261212112500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(21)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212112500 +0800" stop="20261212113000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(22)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212113000 +0800" stop="20261212113500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212113500 +0800" stop="20261212114000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(24)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212114000 +0800" stop="20261212114500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(25)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212114500 +0800" stop="20261212115000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(26)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212115000 +0800" stop="20261212115500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(27)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212115500 +0800" stop="20261212120000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(28)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212120000 +0800" stop="20261212120500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212120500 +0800" stop="20261212121000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212121000 +0800" stop="20261212121500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212121500 +0800" stop="20261212122000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212122000 +0800" stop="20261212122500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212122500 +0800" stop="20261212123000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212123000 +0800" stop="20261212123500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212123500 +0800" stop="20261212124000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212124000 +0800" stop="20261212124500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(21)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212124500 +0800" stop="20261212125000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(22)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212125000 +0800" stop="20261212125500 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212125500 +0800" stop="20261212130000 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(24)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212130000 +0800" stop="20261212130900 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212130900 +0800" stop="20261212131800 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(24)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212131800 +0800" stop="20261212132800 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(25)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212132800 +0800" stop="20261212133700 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(26)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212133700 +0800" stop="20261212134700 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(27)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212134700 +0800" stop="20261212135600 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(28)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212135600 +0800" stop="20261212140600 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(29)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212140600 +0800" stop="20261212141500 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(30)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212141500 +0800" stop="20261212142500 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(31)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212142500 +0800" stop="20261212143400 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(32)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212143400 +0800" stop="20261212144400 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(33)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212144400 +0800" stop="20261212145300 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(34)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212145300 +0800" stop="20261212150300 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(35)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212150300 +0800" stop="20261212151200 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(36)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212151200 +0800" stop="20261212152200 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(37)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212152200 +0800" stop="20261212153100 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(38)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212153100 +0800" stop="20261212154000 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(39)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212154000 +0800" stop="20261212155000 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(40)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212155000 +0800" stop="20261212160000 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(41)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212160000 +0800" stop="20261212161200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212161200 +0800" stop="20261212162400 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212162400 +0800" stop="20261212163600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212163600 +0800" stop="20261212164800 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212164800 +0800" stop="20261212170000 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212170000 +0800" stop="20261212170300 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212170300 +0800" stop="20261212171700 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212171700 +0800" stop="20261212173200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212173200 +0800" stop="20261212174300 +0800">
+		<title lang="zh">奇妙萌可之奇迹公主(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212174300 +0800" stop="20261212175500 +0800">
+		<title lang="zh">奇妙萌可之奇迹公主(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212194800 +0800" stop="20261212200000 +0800">
+		<title lang="zh">咖宝车神之星卫战队(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212200000 +0800" stop="20261212201300 +0800">
+		<title lang="zh">酷卡指环车神(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212201300 +0800" stop="20261212201700 +0800">
+		<title lang="zh">奶龙搞怪大作战(26)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212201700 +0800" stop="20261212202100 +0800">
+		<title lang="zh">奶龙搞怪大作战(27)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212202100 +0800" stop="20261212202500 +0800">
+		<title lang="zh">奶龙搞怪大作战(28)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212202500 +0800" stop="20261212202900 +0800">
+		<title lang="zh">奶龙搞怪大作战(29)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212202900 +0800" stop="20261212203400 +0800">
+		<title lang="zh">奶龙搞怪大作战(30)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212203400 +0800" stop="20261212203800 +0800">
+		<title lang="zh">奶龙搞怪大作战(31)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212203800 +0800" stop="20261212204200 +0800">
+		<title lang="zh">奶龙搞怪大作战(32)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212204200 +0800" stop="20261212204600 +0800">
+		<title lang="zh">奶龙搞怪大作战(33)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212204600 +0800" stop="20261212205100 +0800">
+		<title lang="zh">奶龙搞怪大作战(34)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212205100 +0800" stop="20261212205500 +0800">
+		<title lang="zh">奶龙搞怪大作战(35)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212205500 +0800" stop="20261212205900 +0800">
+		<title lang="zh">奶龙搞怪大作战(36)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212205900 +0800" stop="20261212210300 +0800">
+		<title lang="zh">奶龙搞怪大作战(37)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212210300 +0800" stop="20261212210800 +0800">
+		<title lang="zh">奶龙搞怪大作战(38)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212210800 +0800" stop="20261212211200 +0800">
+		<title lang="zh">奶龙搞怪大作战(39)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212211200 +0800" stop="20261212211600 +0800">
+		<title lang="zh">奶龙搞怪大作战(40)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212211600 +0800" stop="20261212212000 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212212000 +0800" stop="20261212212500 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212212500 +0800" stop="20261212214000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212214000 +0800" stop="20261212215500 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212215500 +0800" stop="20261212221000 +0800">
+		<title lang="zh">虹猫蓝兔七侠传(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212221000 +0800" stop="20261212235000 +0800">
+		<title lang="zh">贝肯熊-火星任务</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261212235000 +0800" stop="20261212235300 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213070000 +0800" stop="20261213070300 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213070300 +0800" stop="20261213071200 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213071200 +0800" stop="20261213072200 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213072200 +0800" stop="20261213073100 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅰ(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213073100 +0800" stop="20261213074100 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅱ(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213074100 +0800" stop="20261213075000 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅱ(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213075000 +0800" stop="20261213080000 +0800">
+		<title lang="zh">宝宝巴士之奇妙汉字Ⅱ(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213080000 +0800" stop="20261213081300 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213081300 +0800" stop="20261213082600 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213082600 +0800" stop="20261213083900 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213083900 +0800" stop="20261213085200 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213085200 +0800" stop="20261213090500 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213090500 +0800" stop="20261213091800 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213091800 +0800" stop="20261213093100 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213093100 +0800" stop="20261213094400 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213094400 +0800" stop="20261213095700 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213095700 +0800" stop="20261213101000 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213101000 +0800" stop="20261213102300 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213102300 +0800" stop="20261213103600 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213103600 +0800" stop="20261213105000 +0800">
+		<title lang="zh">奇妙萌可之魔法钥匙(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213105000 +0800" stop="20261213105500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(29)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213105500 +0800" stop="20261213110000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(30)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213110000 +0800" stop="20261213110500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(31)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213110500 +0800" stop="20261213111000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(32)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213111000 +0800" stop="20261213111500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(33)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213111500 +0800" stop="20261213112000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(34)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213112000 +0800" stop="20261213112500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(35)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213112500 +0800" stop="20261213113000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(36)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213113000 +0800" stop="20261213113500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(37)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213113500 +0800" stop="20261213114000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(38)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213114000 +0800" stop="20261213114500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(39)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213114500 +0800" stop="20261213115000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(40)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213115000 +0800" stop="20261213115500 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(41)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213115500 +0800" stop="20261213120000 +0800">
+		<title lang="zh">小猪佩奇Ⅶ(42)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213120000 +0800" stop="20261213120400 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(25)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213120400 +0800" stop="20261213120900 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(26)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213120900 +0800" stop="20261213121400 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(27)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213121400 +0800" stop="20261213121800 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(28)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213121800 +0800" stop="20261213122300 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(29)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213122300 +0800" stop="20261213122800 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(30)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213122800 +0800" stop="20261213123200 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(31)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213123200 +0800" stop="20261213123700 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(32)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213123700 +0800" stop="20261213124200 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(33)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213124200 +0800" stop="20261213124600 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(34)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213124600 +0800" stop="20261213125100 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(35)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213125100 +0800" stop="20261213125600 +0800">
+		<title lang="zh">小猪佩奇Ⅷ(36)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213125600 +0800" stop="20261213130500 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(45)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213130500 +0800" stop="20261213131400 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(46)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213131400 +0800" stop="20261213132300 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(47)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213132300 +0800" stop="20261213133300 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(48)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213133300 +0800" stop="20261213134200 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(49)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213134200 +0800" stop="20261213135100 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(50)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213135100 +0800" stop="20261213140000 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(51)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213140000 +0800" stop="20261213141000 +0800">
+		<title lang="zh">奶龙搞怪大作战Ⅱ(52)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213141000 +0800" stop="20261213141800 +0800">
+		<title lang="zh">奶龙之奇妙冒险(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213141800 +0800" stop="20261213142600 +0800">
+		<title lang="zh">奶龙之奇妙冒险(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213142600 +0800" stop="20261213143500 +0800">
+		<title lang="zh">奶龙之奇妙冒险(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213143500 +0800" stop="20261213144300 +0800">
+		<title lang="zh">奶龙之奇妙冒险(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213144300 +0800" stop="20261213145200 +0800">
+		<title lang="zh">奶龙之奇妙冒险(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213145200 +0800" stop="20261213150000 +0800">
+		<title lang="zh">奶龙之奇妙冒险(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213150000 +0800" stop="20261213150900 +0800">
+		<title lang="zh">奶龙之奇妙冒险(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213150900 +0800" stop="20261213151700 +0800">
+		<title lang="zh">奶龙之奇妙冒险(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213151700 +0800" stop="20261213152600 +0800">
+		<title lang="zh">奶龙之奇妙冒险(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213152600 +0800" stop="20261213153400 +0800">
+		<title lang="zh">奶龙之奇妙冒险(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213153400 +0800" stop="20261213154200 +0800">
+		<title lang="zh">奶龙之奇妙冒险(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213154200 +0800" stop="20261213155100 +0800">
+		<title lang="zh">奶龙之奇妙冒险(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213155100 +0800" stop="20261213160000 +0800">
+		<title lang="zh">奶龙之奇妙冒险(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213160000 +0800" stop="20261213161200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213161200 +0800" stop="20261213162400 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(21)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213162400 +0800" stop="20261213163600 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(22)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213163600 +0800" stop="20261213164800 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(23)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213164800 +0800" stop="20261213170000 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅹ(24)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213170000 +0800" stop="20261213170300 +0800">
+		<title lang="zh">麦咭儿歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213170300 +0800" stop="20261213171700 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(19)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213171700 +0800" stop="20261213173200 +0800">
+		<title lang="zh">猪猪侠之竞速小英雄Ⅺ(20)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213173200 +0800" stop="20261213174300 +0800">
+		<title lang="zh">奇妙萌可之奇迹公主(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213174300 +0800" stop="20261213175500 +0800">
+		<title lang="zh">奇妙萌可之奇迹公主(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213175500 +0800" stop="20261213180600 +0800">
+		<title lang="zh">奇妙萌可之奇迹公主(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213180600 +0800" stop="20261213181800 +0800">
+		<title lang="zh">奇妙萌可之奇迹公主(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213181800 +0800" stop="20261213182500 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(1)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213182500 +0800" stop="20261213183200 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(2)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213183200 +0800" stop="20261213183900 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213183900 +0800" stop="20261213184600 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(4)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213184600 +0800" stop="20261213185300 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(5)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213185300 +0800" stop="20261213190000 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(6)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213193200 +0800" stop="20261213193600 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(7)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213193600 +0800" stop="20261213194000 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(8)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213194000 +0800" stop="20261213194400 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(9)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213194400 +0800" stop="20261213194800 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213194800 +0800" stop="20261213200000 +0800">
+		<title lang="zh">咖宝车神之星卫战队(10)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213200000 +0800" stop="20261213201300 +0800">
+		<title lang="zh">酷卡指环车神(3)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213201300 +0800" stop="20261213201900 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(11)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213201900 +0800" stop="20261213202600 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(12)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213202600 +0800" stop="20261213203200 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(13)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213203200 +0800" stop="20261213203900 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(14)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213203900 +0800" stop="20261213204500 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(15)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213204500 +0800" stop="20261213205200 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(16)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213205200 +0800" stop="20261213205800 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(17)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213205800 +0800" stop="20261213210500 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(18)</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="金鹰卡通" start="20261213210500 +0800" stop="20261213211100 +0800">
+		<title lang="zh">奶龙与小七之大战暴暴龙(19)</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="陕西卫视" start="20261206000000 +0800" stop="20261206003500 +0800">
